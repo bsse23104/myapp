@@ -1,0 +1,18 @@
+#! frontend-C:\semester 5\flask_mysql_app\phase3\frontend-persistentVolumeClaim.yaml
+# Generated code, do not edit
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+    name: frontend-c--semester-5-flask-mysql-app-phase3-frontend
+    namespace: phase3
+    labels:
+        com.docker.compose.service: frontend
+        com.docker.compose.volume: C:\semester 5\flask_mysql_app\phase3\frontend
+spec:
+    accessModes:
+        # TODO would need to check which services use this volume
+        - ReadWriteOnce
+    volumeMode: Filesystem
+    resources:
+        requests:
+            storage: 100Mi
